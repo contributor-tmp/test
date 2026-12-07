@@ -4,7 +4,7 @@ Hitch is a  Collaborative Workspace Platform, leveraging the power of Next.js an
 ## Tech Stack 
 * Nodejs (v16.18.0)
 * Nextjs..
-* MongoDB
+* MongoDBaaa
 * WebSockets - SocketIO
 * Antd/Tailwind/MUI
 * NextUI
